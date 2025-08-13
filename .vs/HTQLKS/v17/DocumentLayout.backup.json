@@ -1,0 +1,306 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\QLKSNet\\HTQLKS\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A8C6BA66-2C9C-4CDA-9F29-BD59F26E73FF}|HTQLKS\\HTQLKS.csproj|d:\\qlksnet\\htqlks\\htqlks\\formlogin.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A8C6BA66-2C9C-4CDA-9F29-BD59F26E73FF}|HTQLKS\\HTQLKS.csproj|solutionrelative:htqlks\\formlogin.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A8C6BA66-2C9C-4CDA-9F29-BD59F26E73FF}|HTQLKS\\HTQLKS.csproj|D:\\QLKSNet\\HTQLKS\\htqlks\\formlogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{A8C6BA66-2C9C-4CDA-9F29-BD59F26E73FF}|HTQLKS\\HTQLKS.csproj|solutionrelative:htqlks\\formlogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A8C6BA66-2C9C-4CDA-9F29-BD59F26E73FF}|HTQLKS\\HTQLKS.csproj|D:\\QLKSNet\\HTQLKS\\htqlks\\formroomdetails.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{A8C6BA66-2C9C-4CDA-9F29-BD59F26E73FF}|HTQLKS\\HTQLKS.csproj|solutionrelative:htqlks\\formroomdetails.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A8C6BA66-2C9C-4CDA-9F29-BD59F26E73FF}|HTQLKS\\HTQLKS.csproj|D:\\QLKSNet\\HTQLKS\\htqlks\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{A8C6BA66-2C9C-4CDA-9F29-BD59F26E73FF}|HTQLKS\\HTQLKS.csproj|solutionrelative:htqlks\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A8C6BA66-2C9C-4CDA-9F29-BD59F26E73FF}|HTQLKS\\HTQLKS.csproj|D:\\QLKSNet\\HTQLKS\\htqlks\\ucquanlydatphongonline.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A8C6BA66-2C9C-4CDA-9F29-BD59F26E73FF}|HTQLKS\\HTQLKS.csproj|solutionrelative:htqlks\\ucquanlydatphongonline.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A8C6BA66-2C9C-4CDA-9F29-BD59F26E73FF}|HTQLKS\\HTQLKS.csproj|D:\\QLKSNet\\HTQLKS\\htqlks\\ucquanlycheckin.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A8C6BA66-2C9C-4CDA-9F29-BD59F26E73FF}|HTQLKS\\HTQLKS.csproj|solutionrelative:htqlks\\ucquanlycheckin.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A8C6BA66-2C9C-4CDA-9F29-BD59F26E73FF}|HTQLKS\\HTQLKS.csproj|D:\\QLKSNet\\HTQLKS\\htqlks\\ucquanlydatphongonline.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A8C6BA66-2C9C-4CDA-9F29-BD59F26E73FF}|HTQLKS\\HTQLKS.csproj|solutionrelative:htqlks\\ucquanlydatphongonline.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A8C6BA66-2C9C-4CDA-9F29-BD59F26E73FF}|HTQLKS\\HTQLKS.csproj|D:\\QLKSNet\\HTQLKS\\htqlks\\ucquanlycheckout.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A8C6BA66-2C9C-4CDA-9F29-BD59F26E73FF}|HTQLKS\\HTQLKS.csproj|solutionrelative:htqlks\\ucquanlycheckout.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A8C6BA66-2C9C-4CDA-9F29-BD59F26E73FF}|HTQLKS\\HTQLKS.csproj|D:\\QLKSNet\\HTQLKS\\htqlks\\ucquanlydatphongonline.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{A8C6BA66-2C9C-4CDA-9F29-BD59F26E73FF}|HTQLKS\\HTQLKS.csproj|solutionrelative:htqlks\\ucquanlydatphongonline.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A8C6BA66-2C9C-4CDA-9F29-BD59F26E73FF}|HTQLKS\\HTQLKS.csproj|D:\\QLKSNet\\HTQLKS\\htqlks\\ucquanlycheckin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A8C6BA66-2C9C-4CDA-9F29-BD59F26E73FF}|HTQLKS\\HTQLKS.csproj|solutionrelative:htqlks\\ucquanlycheckin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A8C6BA66-2C9C-4CDA-9F29-BD59F26E73FF}|HTQLKS\\HTQLKS.csproj|D:\\QLKSNet\\HTQLKS\\htqlks\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A8C6BA66-2C9C-4CDA-9F29-BD59F26E73FF}|HTQLKS\\HTQLKS.csproj|solutionrelative:htqlks\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A8C6BA66-2C9C-4CDA-9F29-BD59F26E73FF}|HTQLKS\\HTQLKS.csproj|D:\\QLKSNet\\HTQLKS\\htqlks\\ucquanlycheckout.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A8C6BA66-2C9C-4CDA-9F29-BD59F26E73FF}|HTQLKS\\HTQLKS.csproj|solutionrelative:htqlks\\ucquanlycheckout.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A8C6BA66-2C9C-4CDA-9F29-BD59F26E73FF}|HTQLKS\\HTQLKS.csproj|D:\\QLKSNet\\HTQLKS\\htqlks\\ucquanlycheckin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{A8C6BA66-2C9C-4CDA-9F29-BD59F26E73FF}|HTQLKS\\HTQLKS.csproj|solutionrelative:htqlks\\ucquanlycheckin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A8C6BA66-2C9C-4CDA-9F29-BD59F26E73FF}|HTQLKS\\HTQLKS.csproj|D:\\QLKSNet\\HTQLKS\\htqlks\\uclaphoadon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{A8C6BA66-2C9C-4CDA-9F29-BD59F26E73FF}|HTQLKS\\HTQLKS.csproj|solutionrelative:htqlks\\uclaphoadon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A8C6BA66-2C9C-4CDA-9F29-BD59F26E73FF}|HTQLKS\\HTQLKS.csproj|D:\\QLKSNet\\HTQLKS\\htqlks\\ucquanlycheckout.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{A8C6BA66-2C9C-4CDA-9F29-BD59F26E73FF}|HTQLKS\\HTQLKS.csproj|solutionrelative:htqlks\\ucquanlycheckout.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A8C6BA66-2C9C-4CDA-9F29-BD59F26E73FF}|HTQLKS\\HTQLKS.csproj|D:\\QLKSNet\\HTQLKS\\htqlks\\uclaphoadon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A8C6BA66-2C9C-4CDA-9F29-BD59F26E73FF}|HTQLKS\\HTQLKS.csproj|solutionrelative:htqlks\\uclaphoadon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A8C6BA66-2C9C-4CDA-9F29-BD59F26E73FF}|HTQLKS\\HTQLKS.csproj|D:\\QLKSNet\\HTQLKS\\htqlks\\ucquanlyphong.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A8C6BA66-2C9C-4CDA-9F29-BD59F26E73FF}|HTQLKS\\HTQLKS.csproj|solutionrelative:htqlks\\ucquanlyphong.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A8C6BA66-2C9C-4CDA-9F29-BD59F26E73FF}|HTQLKS\\HTQLKS.csproj|D:\\QLKSNet\\HTQLKS\\htqlks\\ucquanlyphong.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{A8C6BA66-2C9C-4CDA-9F29-BD59F26E73FF}|HTQLKS\\HTQLKS.csproj|solutionrelative:htqlks\\ucquanlyphong.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "FormLogin.cs [Design]",
+              "DocumentMoniker": "D:\\QLKSNet\\HTQLKS\\HTQLKS\\FormLogin.cs",
+              "RelativeDocumentMoniker": "HTQLKS\\FormLogin.cs",
+              "ToolTip": "D:\\QLKSNet\\HTQLKS\\HTQLKS\\FormLogin.cs [Design]",
+              "RelativeToolTip": "HTQLKS\\FormLogin.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-05T07:46:45.041Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "FormLogin.Designer.cs",
+              "DocumentMoniker": "D:\\QLKSNet\\HTQLKS\\HTQLKS\\FormLogin.Designer.cs",
+              "RelativeDocumentMoniker": "HTQLKS\\FormLogin.Designer.cs",
+              "ToolTip": "D:\\QLKSNet\\HTQLKS\\HTQLKS\\FormLogin.Designer.cs",
+              "RelativeToolTip": "HTQLKS\\FormLogin.Designer.cs",
+              "ViewState": "AgIAAJYAAAAAAAAAAAAYwBYAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-05T07:46:41.21Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ucQuanLyCheckIn.Designer.cs",
+              "DocumentMoniker": "D:\\QLKSNet\\HTQLKS\\HTQLKS\\ucQuanLyCheckIn.Designer.cs",
+              "RelativeDocumentMoniker": "HTQLKS\\ucQuanLyCheckIn.Designer.cs",
+              "ToolTip": "D:\\QLKSNet\\HTQLKS\\HTQLKS\\ucQuanLyCheckIn.Designer.cs",
+              "RelativeToolTip": "HTQLKS\\ucQuanLyCheckIn.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-22T15:46:14.399Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ucQuanLyDatPhongOnline.cs",
+              "DocumentMoniker": "D:\\QLKSNet\\HTQLKS\\HTQLKS\\ucQuanLyDatPhongOnline.cs",
+              "RelativeDocumentMoniker": "HTQLKS\\ucQuanLyDatPhongOnline.cs",
+              "ToolTip": "D:\\QLKSNet\\HTQLKS\\HTQLKS\\ucQuanLyDatPhongOnline.cs",
+              "RelativeToolTip": "HTQLKS\\ucQuanLyDatPhongOnline.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAABPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-30T08:49:44.508Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "FormRoomDetails.cs [Design]",
+              "DocumentMoniker": "D:\\QLKSNet\\HTQLKS\\HTQLKS\\FormRoomDetails.cs",
+              "RelativeDocumentMoniker": "HTQLKS\\FormRoomDetails.cs",
+              "ToolTip": "D:\\QLKSNet\\HTQLKS\\HTQLKS\\FormRoomDetails.cs [Design]",
+              "RelativeToolTip": "HTQLKS\\FormRoomDetails.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-21T09:27:22.102Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "D:\\QLKSNet\\HTQLKS\\HTQLKS\\Form1.cs",
+              "RelativeDocumentMoniker": "HTQLKS\\Form1.cs",
+              "ToolTip": "D:\\QLKSNet\\HTQLKS\\HTQLKS\\Form1.cs [Design]",
+              "RelativeToolTip": "HTQLKS\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-21T09:04:29.247Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ucQuanLyCheckOut.cs",
+              "DocumentMoniker": "D:\\QLKSNet\\HTQLKS\\HTQLKS\\ucQuanLyCheckOut.cs",
+              "RelativeDocumentMoniker": "HTQLKS\\ucQuanLyCheckOut.cs",
+              "ToolTip": "D:\\QLKSNet\\HTQLKS\\HTQLKS\\ucQuanLyCheckOut.cs",
+              "RelativeToolTip": "HTQLKS\\ucQuanLyCheckOut.cs",
+              "ViewState": "AgIAAMEAAAAAAAAAAAA3wNAAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-28T07:44:32.523Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ucQuanLyCheckOut.Designer.cs",
+              "DocumentMoniker": "D:\\QLKSNet\\HTQLKS\\HTQLKS\\ucQuanLyCheckOut.Designer.cs",
+              "RelativeDocumentMoniker": "HTQLKS\\ucQuanLyCheckOut.Designer.cs",
+              "ToolTip": "D:\\QLKSNet\\HTQLKS\\HTQLKS\\ucQuanLyCheckOut.Designer.cs",
+              "RelativeToolTip": "HTQLKS\\ucQuanLyCheckOut.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-27T13:01:23.608Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "ucQuanLyCheckOut.cs [Design]",
+              "DocumentMoniker": "D:\\QLKSNet\\HTQLKS\\HTQLKS\\ucQuanLyCheckOut.cs",
+              "RelativeDocumentMoniker": "HTQLKS\\ucQuanLyCheckOut.cs",
+              "ToolTip": "D:\\QLKSNet\\HTQLKS\\HTQLKS\\ucQuanLyCheckOut.cs [Design]",
+              "RelativeToolTip": "HTQLKS\\ucQuanLyCheckOut.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-27T13:01:01.602Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "ucLapHoaDon.cs [Design]",
+              "DocumentMoniker": "D:\\QLKSNet\\HTQLKS\\HTQLKS\\ucLapHoaDon.cs",
+              "RelativeDocumentMoniker": "HTQLKS\\ucLapHoaDon.cs",
+              "ToolTip": "D:\\QLKSNet\\HTQLKS\\HTQLKS\\ucLapHoaDon.cs [Design]",
+              "RelativeToolTip": "HTQLKS\\ucLapHoaDon.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-27T13:01:28.462Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ucQuanLyDatPhongOnline.Designer.cs",
+              "DocumentMoniker": "D:\\QLKSNet\\HTQLKS\\HTQLKS\\ucQuanLyDatPhongOnline.Designer.cs",
+              "RelativeDocumentMoniker": "HTQLKS\\ucQuanLyDatPhongOnline.Designer.cs",
+              "ToolTip": "D:\\QLKSNet\\HTQLKS\\HTQLKS\\ucQuanLyDatPhongOnline.Designer.cs",
+              "RelativeToolTip": "HTQLKS\\ucQuanLyDatPhongOnline.Designer.cs",
+              "ViewState": "AgIAADkCAAAAAAAAAAAwwFYCAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-30T06:00:46.276Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ucQuanLyDatPhongOnline.cs [Design]",
+              "DocumentMoniker": "D:\\QLKSNet\\HTQLKS\\HTQLKS\\ucQuanLyDatPhongOnline.cs",
+              "RelativeDocumentMoniker": "HTQLKS\\ucQuanLyDatPhongOnline.cs",
+              "ToolTip": "D:\\QLKSNet\\HTQLKS\\HTQLKS\\ucQuanLyDatPhongOnline.cs [Design]",
+              "RelativeToolTip": "HTQLKS\\ucQuanLyDatPhongOnline.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-30T07:42:33.791Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ucQuanLyCheckIn.cs",
+              "DocumentMoniker": "D:\\QLKSNet\\HTQLKS\\HTQLKS\\ucQuanLyCheckIn.cs",
+              "RelativeDocumentMoniker": "HTQLKS\\ucQuanLyCheckIn.cs",
+              "ToolTip": "D:\\QLKSNet\\HTQLKS\\HTQLKS\\ucQuanLyCheckIn.cs",
+              "RelativeToolTip": "HTQLKS\\ucQuanLyCheckIn.cs",
+              "ViewState": "AgIAAIMAAAAAAAAAAAD4v5oAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-22T08:35:47.98Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "D:\\QLKSNet\\HTQLKS\\HTQLKS\\Form1.cs",
+              "RelativeDocumentMoniker": "HTQLKS\\Form1.cs",
+              "ToolTip": "D:\\QLKSNet\\HTQLKS\\HTQLKS\\Form1.cs",
+              "RelativeToolTip": "HTQLKS\\Form1.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAQwB4AAABWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-21T09:26:37.069Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "ucQuanLyCheckIn.cs [Design]",
+              "DocumentMoniker": "D:\\QLKSNet\\HTQLKS\\HTQLKS\\ucQuanLyCheckIn.cs",
+              "RelativeDocumentMoniker": "HTQLKS\\ucQuanLyCheckIn.cs",
+              "ToolTip": "D:\\QLKSNet\\HTQLKS\\HTQLKS\\ucQuanLyCheckIn.cs [Design]",
+              "RelativeToolTip": "HTQLKS\\ucQuanLyCheckIn.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-22T08:36:02.57Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "ucQuanLyPhong.cs [Design]",
+              "DocumentMoniker": "D:\\QLKSNet\\HTQLKS\\HTQLKS\\ucQuanLyPhong.cs",
+              "RelativeDocumentMoniker": "HTQLKS\\ucQuanLyPhong.cs",
+              "ToolTip": "D:\\QLKSNet\\HTQLKS\\HTQLKS\\ucQuanLyPhong.cs [Design]",
+              "RelativeToolTip": "HTQLKS\\ucQuanLyPhong.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-22T08:36:06.493Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "ucQuanLyPhong.Designer.cs",
+              "DocumentMoniker": "D:\\QLKSNet\\HTQLKS\\HTQLKS\\ucQuanLyPhong.Designer.cs",
+              "RelativeDocumentMoniker": "HTQLKS\\ucQuanLyPhong.Designer.cs",
+              "ToolTip": "D:\\QLKSNet\\HTQLKS\\HTQLKS\\ucQuanLyPhong.Designer.cs",
+              "RelativeToolTip": "HTQLKS\\ucQuanLyPhong.Designer.cs",
+              "ViewState": "AgIAAEMAAAAAAAAAAAAnwFkAAADRAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-23T10:13:49.621Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "ucLapHoaDon.cs",
+              "DocumentMoniker": "D:\\QLKSNet\\HTQLKS\\HTQLKS\\ucLapHoaDon.cs",
+              "RelativeDocumentMoniker": "HTQLKS\\ucLapHoaDon.cs",
+              "ToolTip": "D:\\QLKSNet\\HTQLKS\\HTQLKS\\ucLapHoaDon.cs",
+              "RelativeToolTip": "HTQLKS\\ucLapHoaDon.cs",
+              "ViewState": "AgIAACwAAAAAAAAAAAAnwEUAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-24T05:22:21.222Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
